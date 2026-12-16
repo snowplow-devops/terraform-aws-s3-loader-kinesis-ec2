@@ -25,21 +25,21 @@ An S3 Loader requires an input stream, an output stream for corrupted data that 
 ```hcl
 module "s3_pipeline_bucket" {
   source  = "snowplow-devops/s3-bucket/aws"
-  version = "0.2.0"
+  version = "0.2.3"
 
   bucket_name = "your-bucket-name"
 }
 
 module "enriched_stream" {
   source  = "snowplow-devops/kinesis-stream/aws"
-  version = "0.2.0"
+  version = "0.3.3"
 
   name = "enriched-stream"
 }
 
 module "bad_1_stream" {
   source  = "snowplow-devops/kinesis-stream/aws"
-  version = "0.2.0"
+  version = "0.3.3"
 
   name = "bad-1-stream"
 }
